@@ -59,6 +59,7 @@ Remove the file hello1.txt
 ## COMMAND AND OUTPUT
 
 List out the file hello1.txt in the current directory
+
 <img width="579" height="181" alt="image" src="https://github.com/user-attachments/assets/22beada7-0936-4540-adc4-4fbd8ce2e927" />
 
 
