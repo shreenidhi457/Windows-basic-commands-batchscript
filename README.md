@@ -72,6 +72,7 @@ List out all the associated file extensions
 
 
 Compare the file hello.txt and rose.txt
+
 <img width="726" height="222" alt="image" src="https://github.com/user-attachments/assets/617f697b-53c2-4fa3-9ab3-c9efdacad62e" />
 
 
